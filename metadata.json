@@ -1,0 +1,6 @@
+{
+  "name": "vioSyria",
+  "description": "Smart AI assistant app for Arabic and multilingual chat, voice conversation, and AI image generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
